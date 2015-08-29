@@ -5,14 +5,19 @@ This page describes some web tools to help explore species interaction data that
 
 A color and icon scheme provide by [Taxa Prisma](https://github.com/jhpoelen/taxaprisma) is used to visually highlight taxa of specific group.
 
-<!> Note that due to performance reasons, only the first 2048 of distinct interactions are imported into the tool. If you'd like to access more, please refer to the [GloBI Data Access](https://github.com/jhpoelen/eol-globi-data/wiki#accessing-species-interaction-data) for alternate data access.
+*Note* Due to performance reasons, only the first 2048 of distinct interactions are imported into the tool. If you'd like to access more, please refer to the [GloBI Data Access](https://github.com/jhpoelen/eol-globi-data/wiki#accessing-species-interaction-data) for alternate data access.
 
 ##Interaction Search
-
-
-##Bundle Diagram
+Restrict your interactions of interest by specifying the focal taxa and interaction you are interested in. Once one or more criteria are provided, an updated list of interactions is shown in the table and associated visualization widgets.
 
 ##Hairball
+Taxa are represented by nodes (circles). The connections between nodes indicate the directed interaction between the nodes. Hover over the node or click on them to learn more about the taxon and associated taxa. To help organize the data, a force-directed algorithm is applied to structure the diagram. When many nodes and interactions are present, the visualization often resembles a hairball, ball of yarn or the result of leaving a cat alone in a room with a roll of toilet paper.
+
+##Bundle Diagram
+Taxa are sorted and laid out in a circle. Lines connected the taxa are subjected to an algorithm that bundles similar interactions to facilitate to detection of patterns in the web. The color of the text along the circle indicates the taxonomic group that the taxon belongs to.
+
+
+
 
 
 
