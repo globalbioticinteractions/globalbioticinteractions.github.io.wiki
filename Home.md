@@ -8,7 +8,7 @@ A color and icon scheme provide by [Taxa Prisma](https://github.com/jhpoelen/tax
 *Note* Due to performance reasons, only the first 2048 of distinct interactions are imported into the tool. If you'd like to access more, please refer to the [GloBI Data Access](https://github.com/jhpoelen/eol-globi-data/wiki#accessing-species-interaction-data) for alternate data access.
 
 ##Interaction Search
-Restrict your interactions of interest by specifying the focal taxa and interaction you are interested in. Once one or more criteria are provided, an updated list of interactions is shown in the table and associated visualization widgets.
+Restrict your interactions of interest by specifying the focal taxa and interaction you are interested in. Once one or more criteria are provided, an updated list of interactions is shown in the table and associated visualization widgets. Additionally, the selected data can be download in form of csv, json and/or dot files.
 
 ##Hairball
 Taxa are represented by nodes (circles). The connections between nodes indicate the directed interaction between the nodes. Hover over the node or click on them to learn more about the taxon and associated taxa. To help organize the data, a force-directed algorithm is applied to structure the diagram. When many nodes and interactions are present, the visualization often resembles a hairball, ball of yarn or the result of leaving a cat alone in a room with a roll of toilet paper.
