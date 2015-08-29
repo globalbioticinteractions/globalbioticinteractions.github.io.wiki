@@ -5,7 +5,7 @@ This page describes some web tools to help explore species interaction data that
 
 A color and icon scheme provide by [Taxa Prisma](https://github.com/jhpoelen/taxaprisma) is used to visually highlight taxa of specific group.
 
-The source code is available [here](http://github.com/globalbioticinteractions/globalbioticinteractions.github.io) and is based on [npm](https://npmjs.org) modules like [globi](https://www.npmjs.com/package/globi), [globi-data](https://www.npmjs.org/package/globi-data), [d3](https://www.npmjs.org/package/d3) and built using [browserify](https://browserify.org).
+The source code is available [here](http://github.com/globalbioticinteractions/globalbioticinteractions.github.io) and is based on [npm](https://npmjs.org) modules like [globi](https://www.npmjs.com/package/globi), [globi-data](https://www.npmjs.org/package/globi-data), [d3](https://www.npmjs.org/package/d3) and built using [browserify](http://browserify.org).
 
 Other species interaction exploration tools are available through Gulf of Mexico Species Interactions (GoMexSI) project at https://gomexsi.tamucc.edu and the [GloBI Explorer](http://danielabar.github.io/globi-proto). 
 
