@@ -7,7 +7,7 @@ A color and icon scheme provide by [Taxa Prisma](https://github.com/jhpoelen/tax
 
 The source code is available [here](http://github.com/globalbioticinteractions/globalbioticinteractions.github.io) and is based on [npm](https://npmjs.org) modules like [globi](https://www.npmjs.com/package/globi), [globi-data](https://www.npmjs.org/package/globi-data), [d3](https://www.npmjs.org/package/d3) and built using [browserify](http://browserify.org).
 
-Other species interaction exploration tools are available through Gulf of Mexico Species Interactions (GoMexSI) project at https://gomexsi.tamucc.edu and the [GloBI Explorer](http://danielabar.github.io/globi-proto). 
+Other species interaction exploration tools are available through Gulf of Mexico Species Interactions (GoMexSI) project at http://gomexsi.tamucc.edu and the [GloBI Explorer](http://danielabar.github.io/globi-proto). 
 
 *Note* Due to performance reasons, only the first 2048 of matching interactions are imported into the tool. If you'd like to access more, please refer to the [GloBI Data Access](https://github.com/jhpoelen/eol-globi-data/wiki#accessing-species-interaction-data) for alternate data access.
 
