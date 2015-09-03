@@ -22,12 +22,14 @@ The map allows to select a spatial area of interest using the area picker. When 
 ![Screenshot of Map](https://raw.githubusercontent.com/globalbioticinteractions/globalbioticinteractions.github.io/master/img/map.png)
 
 ##Hairball
-Taxa are represented by nodes (circles). The connections between nodes indicate the directed interaction between the nodes. Hover over the node or click on them to learn more about the taxon and associated taxa. To help organize the data, a force-directed algorithm is applied to structure the diagram. When many nodes and interactions are present, the visualization often resembles a hairball, ball of yarn or the result of leaving a cat alone in a room with a roll of toilet paper. The direction of the arrows is from customer (e.g. predator) to resource (e.g. prey).
+Taxa are represented by nodes (circles). The connections between nodes indicate the directed interaction between the nodes. Hover over the node or click on them to learn more about the taxon and associated taxa. To help organize the data, a force-directed algorithm is applied to structure the diagram. When many nodes and interactions are present, the visualization often resembles a hairball, ball of yarn or the result of leaving a cat alone in a room with a roll of toilet paper. The direction of the arrows is from customer (e.g. predator) to resource (e.g. prey). The colors of the nodes use the color scheme of https://github.com/jhpoelen/taxaprisma .
 
 ![Screenshot of Hairball Diagram](https://raw.githubusercontent.com/globalbioticinteractions/globalbioticinteractions.github.io/master/img/hairball.png)
 
 ##Bundle Diagram
 Taxa are laid out in a circle and sorted by taxon hierarchy, so that similar taxa are grouped. Lines connecting the taxa are subjected to an algorithm that bundles similar interactions to facilitate to detection of patterns in the web. The color of the text along the circle indicates the taxonomic group that the taxon belongs to.
+
+The colors of the taxon names use the color scheme of https://github.com/jhpoelen/taxaprisma . The bundles are color red whenever a consumer name is selected. If a resource name is selected the links are colored green.
 
 ![Screenshot of a bundle diagram](https://raw.githubusercontent.com/globalbioticinteractions/globalbioticinteractions.github.io/master/img//bundle.png)
 
