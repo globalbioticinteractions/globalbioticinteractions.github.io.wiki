@@ -16,8 +16,13 @@ Restrict your interactions of interest by specifying the focal taxa and interact
 
 ![Screenshot of Taxon Search](https://raw.githubusercontent.com/globalbioticinteractions/globalbioticinteractions.github.io/master/img/search.png)
 
+##Map
+The map allows to select a spatial area of interest using the area picker. When the area picker is shown the results shown in the other panels are updated to include only the interactions that were reported to occur within the selected area. The circles and numbers represent the number of locations for which interaction data are present. In order to avoid visual clutter, individual markers are grouped into circles. 
+
+![Screenshot of Map](https://raw.githubusercontent.com/globalbioticinteractions/globalbioticinteractions.github.io/master/img/map.png)
+
 ##Hairball
-Taxa are represented by nodes (circles). The connections between nodes indicate the directed interaction between the nodes. Hover over the node or click on them to learn more about the taxon and associated taxa. To help organize the data, a force-directed algorithm is applied to structure the diagram. When many nodes and interactions are present, the visualization often resembles a hairball, ball of yarn or the result of leaving a cat alone in a room with a roll of toilet paper.
+Taxa are represented by nodes (circles). The connections between nodes indicate the directed interaction between the nodes. Hover over the node or click on them to learn more about the taxon and associated taxa. To help organize the data, a force-directed algorithm is applied to structure the diagram. When many nodes and interactions are present, the visualization often resembles a hairball, ball of yarn or the result of leaving a cat alone in a room with a roll of toilet paper. The direction of the arrows is from customer (e.g. predator) to resource (e.g. prey).
 
 ![Screenshot of Hairball Diagram](https://raw.githubusercontent.com/globalbioticinteractions/globalbioticinteractions.github.io/master/img/hairball.png)
 
