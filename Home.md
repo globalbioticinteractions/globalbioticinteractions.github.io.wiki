@@ -31,7 +31,7 @@ Taxa are laid out in a circle and sorted by taxon hierarchy, so that similar tax
 
 The colors of the taxon names use the color scheme of https://github.com/jhpoelen/taxaprisma . The bundles are color red whenever a consumer name is selected. If a resource name is selected the links are colored green.
 
-![Screenshot of a bundle diagram](https://raw.githubusercontent.com/globalbioticinteractions/globalbioticinteractions.github.io/master/assets/bundle.png)
+![Screenshot of a bundle diagram](https://raw.githubusercontent.com/globalbioticinteractions/globalbioticinteractions.github.io/master/img/bundle.png)
 
 
 
