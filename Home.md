@@ -29,7 +29,7 @@ Taxa are represented by nodes (circles). The connections between nodes indicate 
 ## Bundle Diagram
 Taxa are laid out in a circle and sorted by taxon hierarchy, so that similar taxa are grouped. Lines connecting the taxa are subjected to an algorithm that bundles similar interactions to facilitate to detection of patterns in the web. The color of the text along the circle indicates the taxonomic group that the taxon belongs to.
 
-The colors of the taxon names use the color scheme of https://github.com/jhpoelen/taxaprisma#colors-and-silhouettes . Note that if a taxon name does not (yet) have an assigned color, it'll appear as black.
+The colors of the taxon names use the color scheme of https://github.com/jhpoelen/taxaprisma#colors-and-silhouettes . Names appear black if a taxon name classification does not (yet) have an assigned color or if the name did not yet link to a taxonomic hierarchy.
 
 The lines (or bundles) between taxa are colored red whenever a consumer name is selected. If a resource name is selected the links are colored green.
 
